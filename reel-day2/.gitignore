@@ -1,0 +1,7 @@
+audio/*.wav
+audio/*.mp3
+audio/timeline.json
+audio_env.json
+snapshots/
+verify/
+frames/
